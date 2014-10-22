@@ -1,4 +1,4 @@
-![00](https://github.com/higoge/image/blob/master/vm05/00.jpg)  
+![00](https://raw.githubusercontent.com/higoge/image/master/vm05/00.jpg)  
 VMWare公司强烈建议在虚拟机安装完操作系统后，立即安装VMware Tools。  
 #### 1. 优点
 - 同步虚拟机和物理机的时间。  
@@ -10,21 +10,21 @@ VMWare公司强烈建议在虚拟机安装完操作系统后，立即安装VMwar
 
 #### 2. 安装VMware Tools  
 菜单栏点击“虚拟机”-> “安装VMware Tools”。  
-![01](https://github.com/higoge/image/blob/master/vm05/01.jpg)  
+![01](https://raw.githubusercontent.com/higoge/image/master/vm05/01.jpg)  
 点击“运行setup64.exe”，或者到光驱中点击。  
-![02](https://github.com/higoge/image/blob/master/vm05/02.jpg)  
+![02](https://raw.githubusercontent.com/higoge/image/master/vm05/02.jpg)  
 点击“下一步”。  
-![03](https://github.com/higoge/image/blob/master/vm05/03.jpg)  
+![03](https://raw.githubusercontent.com/higoge/image/master/vm05/03.jpg)  
 点击“自定义安装”。  
-![04](https://github.com/higoge/image/blob/master/vm05/04.jpg)  
+![04](https://raw.githubusercontent.com/higoge/image/master/vm05/04.jpg)  
 看一下要安装的内容，点击“下一步”。  
-![05](https://github.com/higoge/image/blob/master/vm05/05.jpg)  
+![05](https://raw.githubusercontent.com/higoge/image/master/vm05/05.jpg)  
 点击“安装”，走你。  
-![06](https://github.com/higoge/image/blob/master/vm05/06.jpg)  
+![06](https://raw.githubusercontent.com/higoge/image/master/vm05/06.jpg)  
 点击“完成”。  
-![07](https://github.com/higoge/image/blob/master/vm05/07.jpg)  
+![07](https://raw.githubusercontent.com/higoge/image/master/vm05/07.jpg)  
 点击“是”，重启。  
-![08](https://github.com/higoge/image/blob/master/vm05/08.jpg)  
+![08](https://raw.githubusercontent.com/higoge/image/master/vm05/08.jpg)  
 重启完成后，试试虚拟机物理机之间的拖拽，复制粘贴等，确实方便。  
 
 #### 总结
