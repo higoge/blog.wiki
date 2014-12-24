@@ -10,3 +10,5 @@
 
 [VMware Workstation11与其他版本的比较](http://www.vmware.com/cn/products/workstation/compare.html)。​
 **注意**：VMWare Workstation11只有64位版本，32位操作系统，请继续使用VMWare Workstation10。
+
+![01](https://raw.githubusercontent.com/higoge/image/master/vm13/01.png)  
