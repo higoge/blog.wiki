@@ -11,7 +11,7 @@ OPEN DNS：208.67.222.222 208.67.220.220
 2. 使用DNSCrypt软件
 我的网盘链接:http://pan.baidu.com/s/1dDH3uVn 密码:bara。到DNSCrypt目录下载。
 下载DNSCryptWin-v0.0.6.exe，并安装。
-https://github.com/opendns/dnscrypt-win-client
+也可到https://github.com/opendns/dnscrypt-win-client下载。
 运行OpenDNSCript，右下角小灯变绿即可。
 ![](https://raw.githubusercontent.com/higoge/image/master/bw05/01.png)
 有些网站就可以访问了。
