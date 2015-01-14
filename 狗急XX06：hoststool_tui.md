@@ -3,7 +3,7 @@
 前面的文章也提到过，对于DNS污染的屏蔽方法，可以通过修改hosts文件进行翻墙。即，强制绑定域名和IP地址的映射。但每个网站都进行修改编写，确实也很麻烦。偶尔发现可以批量修改hosts的软件，hoststool，介绍下其使用方法。
 
 #### 1. 获取
-本公众号回复“共享”，获取百度盘的共享连接，到hoststool_tui文件夹下下载rar包，并解压。
+我的网盘链接:http://pan.baidu.com/s/1dDH3uVn 密码:bara。到hoststool_tui文件夹下下载rar包，并解压。
 
 #### 2. 运行
 运行hoststool.exe。
