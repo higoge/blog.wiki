@@ -1,3 +1,5 @@
+![](https://raw.githubusercontent.com/higoge/image/master/bw06/00.jpg)  
+
 前面的文章也提到过，对于DNS污染的屏蔽方法，可以通过修改hosts文件进行翻墙。即，强制绑定域名和IP地址的映射。但每个网站都进行修改编写，确实也很麻烦。偶尔发现可以批量修改hosts的软件，hoststool，介绍下其使用方法。
 
 #### 1. 获取
